@@ -123,6 +123,10 @@ app.*.symbols
 
 # Node/backend
 node_modules/
-.env
 .DS_Store
 !package-lock.json
+
+# IDE and local Firebase config
+.idea/
+*.iml
+google-services.json
